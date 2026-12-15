@@ -1,16 +1,18 @@
 # Knowboard Tap
 
-## How do I install these formulae?
+Homebrew formula to install the [knowboard-lsp](https://www.knowboard.dev).
 
-`brew install knowboard/tap/<formula>`
+## How do I install this?
 
-Or `brew tap knowboard/tap` and then `brew install <formula>`.
+`brew install knowboard/tap/knowboard-lsp`
+
+Or `brew tap knowboard/tap` and then `brew install knowboard-lsp`.
 
 Or, in a `brew bundle` `Brewfile`:
 
 ```ruby
 tap "knowboard/tap"
-brew "<formula>"
+brew "knowboard-lsp"
 ```
 
 ## Documentation
